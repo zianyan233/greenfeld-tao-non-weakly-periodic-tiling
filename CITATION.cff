@@ -2,7 +2,9 @@ cff-version: 1.2.0
 message: "If you use this research artifact, please cite it as follows."
 title: "A cubic tiling that is not weakly periodic"
 authors:
-  - name: "Lane 27 research artifact"
+  - family-names: Wang
+    given-names: Yuanhongde
+    orcid: "https://orcid.org/0009-0002-0915-1481"
 type: software
 version: 1.0.0
 date-released: 2026-12-15

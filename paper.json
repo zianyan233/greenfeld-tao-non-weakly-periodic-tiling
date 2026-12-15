@@ -1,0 +1,16 @@
+{
+  "title": "A cubic tiling that is not weakly periodic",
+  "authors": [{"name":"Yuanhongde Wang","orcid":"0009-0002-0915-1481"}],
+  "date": "2026-12-15",
+  "status": "preprint",
+  "version": "1.0.0",
+  "license": "MIT",
+  "pdf": "paper/main.pdf",
+  "tex": "paper/main.tex",
+  "abstract": "A level-one translational tiling of the integer lattice by the discrete cube has a translation set that is not a finite disjoint union of singly periodic sets. This answers Question 10.7 in dimension three and extends to the same construction in every higher dimension. The cube also admits fully periodic tilings.",
+  "problemSources": [
+    {"label":"Annals of Mathematics 2024 · Greenfeld and Tao, §10.5, Question 10.7","url":"https://arxiv.org/pdf/2211.15847v3#page=48"}
+  ],
+  "verification": "Lean 4.33.1 checks the dimension-three existence theorem with six standard-axiom probes. The all-dimensions extension is a paper proof; Python replays finite consistency checks.",
+  "aiDisclosure": "AI assisted the construction, writing, formalization and internal verification; no external peer review."
+}

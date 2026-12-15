@@ -1,13 +1,17 @@
 \documentclass[11pt]{article}
+\pdftrailerid{}
+\pdfinfoomitdate=1
 \input{glyphtounicode}
 \pdfgentounicode=1
+\usepackage{lmodern}
 \usepackage{amsmath,amsthm,amssymb}
 \usepackage[margin=1.15in]{geometry}
-\usepackage[hidelinks]{hyperref}
+\usepackage[hidelinks,pdfauthor={Yuanhongde Wang},
+  pdftitle={A cubic tiling that is not weakly periodic}]{hyperref}
 \newtheorem{theorem}{Theorem}
 \newcommand{\Z}{\mathbb Z}
 \title{A cubic tiling that is not weakly periodic}
-\author{Lane 27 research artifact}
+\author{Yuanhongde Wang}
 \date{December 2026}
 \begin{document}
 \maketitle
@@ -93,8 +97,13 @@ at all.
 The same cube also has the fully periodic translation set $2\Z^d$.
 Accordingly the result concerns the structure of one translation set,
 not the existence of a tile with no fully periodic tiling. The
-accompanying Lean formalization checks the full dimension-three
-existence statement; the written construction treats arbitrary $d\ge3$.
+Lean formalization proves the dimension-three existence statement.
+Its missing-multiple lemma uses an integer multiplier; the positive
+choice in every dimension $d\ge 3$ is proved above.
+
+\paragraph{Disclosure.} AI assisted with the construction, writing,
+proof checks and formalization. This independent preprint has not
+undergone external peer review.
 
 \begin{thebibliography}{9}
 \bibitem{gt}

@@ -1,7 +1,7 @@
 module
 
 public import Mathlib.Data.Nat.Factorial.Basic
-public import Mathlib.Data.Int.NatAbs
+public import Mathlib.Data.Int.Basic
 public import Mathlib.Algebra.Group.Pi.Basic
 public import Mathlib.Data.Fintype.Pi
 public import Mathlib.Data.Fintype.Prod
@@ -108,12 +108,12 @@ theorem shift_eq {i : Fin 3} {x : V} (h : Tube i x) : shift x = basis i := by
   classical
   have hex : ∃ i, Tube i x := ⟨i, h⟩
   unfold shift
-  rw [dite_eq_left hex, tube_unique (Classical.choose_spec hex) h]
+  rw [dif_pos hex, tube_unique (Classical.choose_spec hex) h]
 
 theorem shift_zero {x : V} (h : ¬ ∃ i, Tube i x) : shift x = 0 := by
   classical
   unfold shift
-  exact dite_eq_right h
+  exact dif_neg h
 
 def coarse (y : V) : V := fun j => y j / 2
 

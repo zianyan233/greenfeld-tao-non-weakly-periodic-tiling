@@ -1,13 +1,10 @@
-# Lane 27 — Greenfeld–Tao Question 10.7
+# Greenfeld–Tao Question 10.7
 
 Rachel Greenfeld and Terence Tao, *A counterexample to the periodic tiling
 conjecture*, **Annals of Mathematics** (2) 200 (2024), no. 1, 301–363,
 §10.5, Question 10.7. [Journal record](https://annals.math.princeton.edu/2024/200-1/p05)
 and [DOI](https://doi.org/10.4007/annals.2024.200.1.5).
 Exact wording checked in the authors' DOI-linked [final version, p. 48](https://arxiv.org/pdf/2211.15847v3#page=48):
-
-The publisher PDF endpoint returned an access gate; the quotation below is
-from the authors' post-publication final version carrying the same DOI.
 
 > Let $d\geqslant 3$ and $F\subset\mathbb{Z}^3$ be finite. Are there any
 > $A\in\operatorname{Tile}(F;\mathbb{Z}^d)$ which are not $1$-weakly periodic?
@@ -32,9 +29,3 @@ the different question of a tile admitting no *fully periodic* tilings;
 that conclusion alone does not rule out weak periodicity. This is a
 public literature check through the stated date, not a guarantee about
 unindexed results or later dates.
-
-**Deduplication.** Checked all 122 records in the supplied repository
-inventory, the separately excluded recently solved projects, and
-available sibling lane targets, statuses and task specifications.
-The inventory's Greenfeld–Tao repository concerns Question 10.9, not
-10.7. No matching sprint target appeared.
