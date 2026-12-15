@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this research artifact, please cite it as follows."
+title: "A cubic tiling that is not weakly periodic"
+authors:
+  - name: "Lane 27 research artifact"
+type: software
+version: 1.0.0
+date-released: 2026-12-15
+license: MIT
+keywords:
+  - "translational tilings"
+  - "weak periodicity"
+  - "Lean 4"
+references:
+  - type: article
+    title: "A counterexample to the periodic tiling conjecture"
+    authors:
+      - family-names: Greenfeld
+        given-names: Rachel
+      - family-names: Tao
+        given-names: Terence
+    journal: "Annals of Mathematics"
+    volume: 200
+    issue: 1
+    start: 301
+    end: 363
+    year: 2024
+    doi: "10.4007/annals.2024.200.1.5"

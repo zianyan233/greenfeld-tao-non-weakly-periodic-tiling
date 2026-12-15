@@ -1,0 +1,8 @@
+$ python3 verification/verify.py
+factorial-boundary checks: 1176
+d=3: 4912 blocked directions, 15625 box points, 2331 neighborhoods of large witnesses
+d=4: 2400 blocked directions, 2401 box points, 1143 neighborhoods of large witnesses
+d=5: 3124 blocked directions, 3125 box points, 1485 neighborhoods of large witnesses
+d=6: 728 blocked directions, 729 box points, 351 neighborhoods of large witnesses
+PASS: exact finite checks; unbounded claim proved separately.
+exit=0

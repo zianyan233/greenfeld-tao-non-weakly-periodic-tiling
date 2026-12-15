@@ -1,0 +1,107 @@
+\documentclass[11pt]{article}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\usepackage{amsmath,amsthm,amssymb}
+\usepackage[margin=1.15in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newcommand{\Z}{\mathbb Z}
+\title{A cubic tiling that is not weakly periodic}
+\author{Lane 27 research artifact}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Greenfeld and Tao asked whether a translational tiling in dimension at
+least three can fail to decompose into finitely many singly periodic
+pieces. We construct such a tiling by the discrete cube $\{0,1\}^d$
+in every $d\ge 3$. Its translation set contains the origin but misses
+a positive multiple of every nonzero integer direction.
+\end{abstract}
+
+\section{The question and result}
+Let $A\oplus F=\Z^d$ mean that the translates $a+F$, $a\in A$, partition
+the lattice. A subset of the lattice is singly periodic if it is
+invariant under translation by some nonzero lattice vector. It is
+$1$-weakly periodic if it is a finite disjoint union of singly periodic
+sets. Question~10.7 of Greenfeld and Tao~\cite[\S 10.5]{gt} asks whether
+there are tilings whose translation sets are not $1$-weakly periodic.
+In $d=3$ the two ambient-lattice expressions in their question agree.
+We prove the natural dimension-by-dimension statement as well.
+
+\begin{theorem}
+For each $d\ge3$, there is a set $A\subseteq\Z^d$ such that
+$A\oplus\{0,1\}^d=\Z^d$, $0\in A$, and for every $v\in\Z^d\setminus\{0\}$
+there is a positive integer $n$ with $nv\notin A$. In particular $A$
+is not $1$-weakly periodic.
+\end{theorem}
+
+\section{Disjoint families of tubes}
+Index the coordinates by $\Z/d\Z$. For each $m\ge2$, assign color
+$m\bmod d$ to the integer magnitudes in the half-open band
+$[m!,(m+1)!)$. Magnitude $1$ is uncolored.
+For $x\in\Z^d$ and a coordinate $i$, let
+\[
+S_i(x)=\{j\ne i:x_j\ne0\}.
+\]
+Define $T_i$ by the following three conditions on $x$:
+$S_i(x)$ is nonempty; if it is a singleton then it is $\{i+1\}$;
+and $|x_j|$ has color $i$ for each $j\in S_i(x)$.
+
+Every $T_i$ is invariant under changes to coordinate $i$. Suppose
+$x\in T_i\cap T_k$ with $i\ne k$. A nonzero coordinate outside
+$\{i,k\}$ would have two different colors. Hence $S_i(x)=\{k\}$ and
+$S_k(x)=\{i\}$ by nonemptiness. The singleton condition gives
+$k=i+1$ and $i=k+1$, which would imply $d\mid 2$. Thus the $T_i$
+are pairwise disjoint, and none contains the origin.
+
+\section{Transporting the standard tiling}
+Let $F=\{0,1\}^d$. On the fine lattice define the regions
+$R_i=\{y:\lfloor y/2\rfloor\in T_i\}$ using coordinatewise floor.
+They are pairwise disjoint. The region $R_i$ is invariant under both
+addition and subtraction of the coordinate vector $e_i$: changing that
+coordinate has no effect on membership. The map
+\[
+M(y)=\begin{cases}
+y+e_i,& y\in R_i,\\
+y,& y\notin\bigcup_i R_i
+\end{cases}
+\]
+is therefore a bijection, with inverse subtracting $e_i$ on the same
+region and fixing the remaining points. For every $f\in F$,
+$\lfloor(2x+f)/2\rfloor=x$. Consequently $M$ translates each tile
+$2x+F$ as a whole and takes the standard partition to a partition by
+translates of $F$. The new translation set is $A=M(2\Z^d)$.
+Since $0$ lies outside the shifted regions, $0\in A$. If $x\in T_i$,
+however, $M^{-1}(2x)=2x-e_i\notin2\Z^d$, so $2x\notin A$.
+
+\section{Blocking every direction}
+For a nonzero $v$, if its support is a singleton $\{j\}$, choose
+$i=j-1$. If its support has size two, choose $i$ outside it. If it has
+size at least three, choose any $i$. Then $S_i(v)$ meets the
+nonempty and singleton conditions for $T_i$. Choose $m\ge2$
+with $m\equiv i\pmod d$ and $m\ge\max_j |v_j|$. For $j\in S_i(v)$,
+\[
+m!\le |m!v_j|\le m!\,m < (m+1)! .
+\]
+Thus $m!v\in T_i$ and $2m!v\notin A$. The singly periodic component
+containing $0$ in any proposed decomposition would contain $\Z v$ for
+its period $v\ne0$, contradicting this missing multiple. This proves
+the theorem; in fact $A$ cannot be covered by singly periodic subsets
+at all.
+
+The same cube also has the fully periodic translation set $2\Z^d$.
+Accordingly the result concerns the structure of one translation set,
+not the existence of a tile with no fully periodic tiling. The
+accompanying Lean formalization checks the full dimension-three
+existence statement; the written construction treats arbitrary $d\ge3$.
+
+\begin{thebibliography}{9}
+\bibitem{gt}
+R.~Greenfeld and T.~Tao,
+\emph{A counterexample to the periodic tiling conjecture},
+Ann. of Math. (2) \textbf{200} (2024), no.~1, 301--363.
+\href{https://doi.org/10.4007/annals.2024.200.1.5}{doi:10.4007/annals.2024.200.1.5}.
+\href{https://arxiv.org/pdf/2211.15847v3\#page=48}{Final author version, Question~10.7}.
+\end{thebibliography}
+\end{document}

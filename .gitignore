@@ -1,0 +1,11 @@
+.DS_Store
+/lean/.lake/
+.codex-tasks/
+__pycache__/
+*.pyc
+*.aux
+*.out
+*.synctex.gz
+*.log
+!/lean/build.log
+!/verification/verify.log
