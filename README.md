@@ -1,5 +1,7 @@
 # A cubic tiling that is not weakly periodic
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25224782.svg)](https://doi.org/10.5281/zenodo.25224782)
+
 **Yuanhongde Wang** · Independent preprint · December 2026
 
 [Paper](paper/main.pdf) · [LaTeX](paper/main.tex) · [Proof](PROOF.md) · [Source question](TARGET.md) · [Proof checks](REVIEW.md)
